@@ -1,0 +1,5 @@
+id,title,severity,timestamp,file
+vuln-0001,XML-RPC Enabled with Pingback and Multicall Methods Allowing DDoS and Brute Force Attacks,HIGH,2026-04-13 09:39:57 UTC,vulnerabilities/vuln-0001.md
+vuln-0003,IDOR Vulnerability in /api/v1/ulb/{id} Endpoint Enables Unauthorized Access to Municipal Data Across States,HIGH,2026-04-13 09:50:15 UTC,vulnerabilities/vuln-0003.md
+vuln-0004,NoSQL Injection in /api/v1/state Endpoint via MongoDB Query Parameter,HIGH,2026-04-13 09:54:20 UTC,vulnerabilities/vuln-0004.md
+vuln-0002,Directory Listing Enabled on Sensitive WordPress Directories Exposing Internal Structure,MEDIUM,2026-04-13 09:43:48 UTC,vulnerabilities/vuln-0002.md
